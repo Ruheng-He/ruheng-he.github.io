@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>何汝恒 · 高级软件工程师</title>
+  <meta name="description" content="何汝恒，高级软件工程师。GitHub: github.com/ruheng-he，邮箱: ruheng.he@gmail.com。">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f5f6f8;
+      --fg: #15181d;
+      --muted: #5a6371;
+      --card: #ffffff;
+      --line: #e3e6eb;
+      --accent: #1f6feb;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1216;
+        --fg: #e8eaee;
+        --muted: #9aa3b0;
+        --card: #161b22;
+        --line: #232a33;
+        --accent: #58a6ff;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: clamp(1rem, 4vw, 3rem);
+      background: var(--bg);
+      color: var(--fg);
+      font-family: system-ui, -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.7;
+    }
+
+    main {
+      width: 100%;
+      max-width: 40rem;
+      padding: clamp(1.5rem, 4vw, 2.75rem);
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.75rem, 5vw, 2.5rem);
+      letter-spacing: 0.02em;
+    }
+
+    .role {
+      margin: 0.35rem 0 1.75rem;
+      color: var(--muted);
+      font-size: clamp(0.95rem, 2.2vw, 1.05rem);
+    }
+
+    .intro {
+      margin: 0 0 2rem;
+    }
+
+    .links {
+      display: grid;
+      gap: 0.75rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      border-top: 1px solid var(--line);
+      padding-top: 1.5rem;
+    }
+
+    .links li {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.25rem 0.75rem;
+      align-items: baseline;
+    }
+
+    .label {
+      min-width: 4.5rem;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      word-break: break-all;
+    }
+
+    a:hover { border-bottom-color: currentColor; }
+
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 3px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>何汝恒</h1>
+      <p class="role">高级软件工程师</p>
+    </header>
+
+    <p class="intro">专注于软件系统设计与实现，重视工程质量、可维护性与长期演进。</p>
+
+    <ul class="links">
+      <li>
+        <span class="label">GitHub</span>
+        <a href="https://github.com/ruheng-he" target="_blank" rel="noopener noreferrer">github.com/ruheng-he</a>
+      </li>
+      <li>
+        <span class="label">Email</span>
+        <a href="mailto:ruheng.he@gmail.com">ruheng.he@gmail.com</a>
+      </li>
+    </ul>
+  </main>
+</body>
+</html>
